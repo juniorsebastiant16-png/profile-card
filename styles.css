@@ -1,0 +1,131 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(185, 75%, 39%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+.bg-top {
+  position: absolute;
+  top: -400px;
+  left: -100px;
+  transform: rotate(50deg)
+}
+
+.bg-bottom {
+  position: absolute;
+  bottom: -400px;
+  right: -100px;
+  transform: rotate(50deg)
+}
+
+.profile-card{
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    width: 350px;
+    border-radius: 15px;
+    background-color:hsl(225, 10%, 92%);
+    font-family: "Kumbh Sans", sans-serif;
+    position: relative;
+
+}
+
+.cover-image{
+    height: 140px;
+    width: 100%;
+}
+
+.img-cover{
+    border-radius: 15px 15px 0 0;
+    object-fit: cover;
+}
+
+.profile-avatar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 96px;
+    width: 96px;
+    position: absolute;
+    top: 100px;
+    transform: translateX(-50%);
+    left: 50%
+}
+
+.img-victor{
+    border-radius: 50px;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+.profile-info{
+    display: flex;
+    height: 120px;
+    width: 100%;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    margin-top: 40px;
+}
+
+.info{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.nombre{
+ font-weight: 800;
+ margin-right: 10px;
+}
+.cuidad{
+    color: hsl(227, 10%, 46%);
+    font-size: 15px;
+    margin-top: 5px;
+    
+}
+.edad{
+    color:hsl(227, 10%, 46%);
+}
+.profile-stats{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 90px;
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid hsl(227, 10%, 46%);
+    margin-bottom: 25px;
+}
+.stats{
+margin-top: 20px;
+
+}
+.number-stat{
+    font-weight: 800;
+    font-size: 20px;
+}
+
+span{
+    color:hsl(227, 10%, 46%);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.attribution{
+    margin-top: 30px;
+}
